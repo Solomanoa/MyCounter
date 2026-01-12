@@ -29,6 +29,22 @@ Counter >> count: aNumber [
 ]
 
 { #category : 'accessing' }
+Counter >> decrement [
+	count := count - 1.
+]
+
+{ #category : 'accessing' }
 Counter >> increment [
 		count := count + 1
+]
+
+{ #category : 'as yet unclassified' }
+Counter >> initialize [ 
+	count := 0
+]
+
+{ #category : 'accessing' }
+Counter >> printOn: aStream [
+	super printOn: aStream.
+	aStream nextPutAll: ' with value: ', count printString.
 ]
